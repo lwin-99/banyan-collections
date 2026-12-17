@@ -1,0 +1,39 @@
+# Secrets: never commit these (Supabase keys, PEAK tokens, email passwords)
+.env
+.env.*
+!.env.example
+
+# Client data: never put real PEAK exports or statements in the repo
+*.xlsx
+*.xls
+*.csv
+data/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Supabase local files
+supabase/.temp/
+supabase/.branches/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
